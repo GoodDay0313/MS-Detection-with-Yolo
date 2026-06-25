@@ -1,0 +1,21 @@
+# Core dependencies for Microstructure2Process
+# Derived from the imports used in Evaluation_Code.ipynb and poly_complexity.py.
+# Versions are left unpinned for flexibility; pin them if exact reproducibility
+# is required.
+
+ultralytics          # YOLOv11n-seg instance segmentation (provides the `YOLO` API)
+opencv-python        # cv2: image I/O and morphological operations
+numpy
+pandas
+shapely              # polygon geometry, IoU, intersections
+scikit-learn         # SVM, StratifiedKFold, cross_val_score, scalers
+xgboost              # XGBoost classifier
+matplotlib           # plotting
+seaborn              # box plots
+joblib
+tqdm
+
+# Optional: only required for the TabPFN classifier in the final notebook cell.
+# Install manually if you wish to reproduce that comparison.
+# tabpfn
+# torch
